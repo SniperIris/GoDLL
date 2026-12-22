@@ -1,0 +1,25 @@
+{
+    "id": 154175668,
+    "name": "Paracosis",
+    "author": "Plutogdtf",
+    "creators": ["Pluto"],
+    "verifier": "Pluto",
+    "verification": "https://www.youtube.com/watch?v=ZqakUpuTVis",
+    "percentToQualify": 100,
+    "enjoyment": "3.6/10",
+    "skillsets": "Wave, Unbalanced",
+    "records": [
+                {
+         "user": "Guest",
+            "link": "https://drive.google.com/file/d/1RE2zrZco6Hflbyy84uslciyEv_8tBR02/view",
+            "percent": 100,
+            "hz": "?"
+        },
+                {
+         "user": "Cosmic",
+            "link": "https://drive.google.com/file/d/15MzAgEZXwZqmvjA7oQ7KY4mU7Sx3C3s0/view",
+            "percent": 100,
+            "hz": "?"
+        }
+    ]
+}
